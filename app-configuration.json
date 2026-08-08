@@ -1,0 +1,26 @@
+
+  "appName": "VITALA",
+  "tagline": "Health: From Confusion to the Right Next Step",
+  "version": "1.0.0",
+  "description": "An AI-powered personalized health and wellness decision companion that helps people understand a safe next step.",
+  "purpose": "Provide clear, supportive, non-diagnostic guidance for everyday health and wellness concerns.",
+  "targetUsers": [
+    "People seeking understandable wellness guidance",
+    "Users who are unsure whether to monitor a concern or seek care",
+    "People building healthy daily habits"
+  ],
+  "corePrinciple": "VITALA focuses on what the user should do next, not on diagnosing a condition.",
+  "supportedInput": [
+    "Free-text concerns",
+    "Daily check-ins",
+    "Wellness goals",
+    "Optional user context"
+  ],
+  "primaryOutputs": [
+    "Suggested next step",
+    "Urgency level",
+    "Practical self-care ideas when appropriate",
+    "Safety escalation guidance"
+  ],
+  "disclaimer": "VITALA is for informational and wellness support only. It does not diagnose, treat, or replace a qualified medical professional."
+}
